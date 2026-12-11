@@ -1,0 +1,1 @@
+{"description":"AI agent that scores Solana long-tail token risk from CoinGecko + GeckoTerminal data","engines":{"node":">=22"},"license":"MIT","name":"solana-longtail-risk-agent","private":true,"scripts":{"start":"node server.mjs","test":"node --test"},"type":"module","version":"1.0.0"}

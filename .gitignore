@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Internal submission draft — do not publish
+SUBMISSION.md
