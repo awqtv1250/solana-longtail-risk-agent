@@ -1,0 +1,646 @@
+{
+  "presets": [
+    {
+      "id": "sample-established",
+      "name": "Solana Blue Chip (Sample)",
+      "symbol": "BLUE"
+    },
+    {
+      "id": "sample-midcap",
+      "name": "Long-Tail Mid Cap (Sample)",
+      "symbol": "TAIL"
+    },
+    {
+      "id": "sample-rugrisk",
+      "name": "Fresh Launch, High Risk (Sample)",
+      "symbol": "MOONX"
+    }
+  ],
+  "results": {
+    "sample-established": {
+      "mode": "sample",
+      "query": "sample-established",
+      "classified": {
+        "kind": "coingecko-id",
+        "value": "sample-established"
+      },
+      "token": {
+        "name": "Solana Blue Chip (Sample)",
+        "symbol": "BLUE",
+        "contract": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+        "priceUsd": 0.4123,
+        "sparkline": [
+          0.39250249,
+          0.39465482,
+          0.3975206,
+          0.39878074,
+          0.40210363,
+          0.40452469,
+          0.40672231,
+          0.40379473,
+          0.40211709,
+          0.40273546,
+          0.40564528,
+          0.407701,
+          0.40762718,
+          0.40760078,
+          0.40842485,
+          0.4119411,
+          0.41163864,
+          0.40959713,
+          0.40805797,
+          0.40542599,
+          0.40236804,
+          0.40681468,
+          0.41133895,
+          0.41241085,
+          0.41297557,
+          0.41310476,
+          0.41055139,
+          0.40871626,
+          0.41258196,
+          0.41028406,
+          0.41104996,
+          0.4138823,
+          0.4108913,
+          0.41447127,
+          0.41486221,
+          0.4136927,
+          0.41551345,
+          0.41549253,
+          0.41382507,
+          0.41269353,
+          0.40949232,
+          0.40847845,
+          0.40669723,
+          0.40920125,
+          0.4133449,
+          0.41659201,
+          0.42076814,
+          0.42166287
+        ]
+      },
+      "snapshot": {
+        "liquidityUsd": 4820000,
+        "volume24hUsd": 2310000,
+        "marketCapUsd": 86000000,
+        "fdvUsd": 92000000,
+        "priceChange24hPct": 3.8,
+        "priceChange7dPct": 9.4,
+        "poolAgeDays": 412,
+        "txns24h": 18240,
+        "buys24h": 9610,
+        "sells24h": 8630,
+        "topHolderPct": 6.2,
+        "mintAuthorityActive": false,
+        "freezeAuthorityActive": false,
+        "poolCount": 14
+      },
+      "pools": [
+        {
+          "dex": "Raydium",
+          "pair": "BLUE / SOL",
+          "liquidityUsd": 2940000,
+          "volume24hUsd": 1420000,
+          "ageDays": 412
+        },
+        {
+          "dex": "Orca",
+          "pair": "BLUE / USDC",
+          "liquidityUsd": 1260000,
+          "volume24hUsd": 610000,
+          "ageDays": 388
+        },
+        {
+          "dex": "Meteora",
+          "pair": "BLUE / SOL",
+          "liquidityUsd": 620000,
+          "volume24hUsd": 280000,
+          "ageDays": 201
+        }
+      ],
+      "report": {
+        "score": 92,
+        "grade": "LOW RISK",
+        "verdict": "Deep liquidity, established pools and no hard safety flags. Still a long-tail asset: size positions accordingly.",
+        "factors": [
+          {
+            "key": "liquidity",
+            "label": "Liquidity depth",
+            "score": 100,
+            "weight": 25,
+            "detail": "$4.82M across 14 pool(s)"
+          },
+          {
+            "key": "turnover",
+            "label": "Trading activity",
+            "score": 90,
+            "weight": 15,
+            "detail": "24h volume is 0.48x liquidity"
+          },
+          {
+            "key": "valuation",
+            "label": "Valuation & size",
+            "score": 95,
+            "weight": 15,
+            "detail": "mcap $86.00M · FDV $92.00M"
+          },
+          {
+            "key": "volatility",
+            "label": "Price stability",
+            "score": 92,
+            "weight": 15,
+            "detail": "24h +3.8% · 7d +9.4%"
+          },
+          {
+            "key": "age",
+            "label": "Pool age",
+            "score": 92,
+            "weight": 10,
+            "detail": "oldest pool ~412 day(s)"
+          },
+          {
+            "key": "flow",
+            "label": "Buy/sell balance",
+            "score": 95,
+            "weight": 10,
+            "detail": "9610 buys / 8630 sells (24h)"
+          },
+          {
+            "key": "authority",
+            "label": "Authority & concentration",
+            "score": 70,
+            "weight": 10,
+            "detail": "mint authority renounced · freeze authority renounced · top holder 6.2%"
+          }
+        ],
+        "alerts": []
+      },
+      "links": [
+        {
+          "label": "Solscan",
+          "url": "https://solscan.io/token/7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        {
+          "label": "GeckoTerminal",
+          "url": "https://www.geckoterminal.com/solana/tokens/7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        {
+          "label": "DexScreener",
+          "url": "https://dexscreener.com/solana/7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        }
+      ],
+      "steps": [
+        {
+          "id": "identify",
+          "label": "Identify token",
+          "detail": "Loading sample snapshot"
+        },
+        {
+          "id": "market",
+          "label": "Fetch CoinGecko market data",
+          "detail": "Price, mcap, FDV, volume, 24h/7d change"
+        },
+        {
+          "id": "pools",
+          "label": "Fetch GeckoTerminal Solana pools",
+          "detail": "Liquidity, pool age, buy/sell flow"
+        },
+        {
+          "id": "score",
+          "label": "Run risk engine",
+          "detail": "7 weighted factors + hard safety flags"
+        },
+        {
+          "id": "report",
+          "label": "Compile due-diligence report",
+          "detail": "Score, alerts, verdict, explorer links"
+        }
+      ],
+      "dataSource": "Built-in sample snapshot (illustrative, not live market data)"
+    },
+    "sample-midcap": {
+      "mode": "sample",
+      "query": "sample-midcap",
+      "classified": {
+        "kind": "coingecko-id",
+        "value": "sample-midcap"
+      },
+      "token": {
+        "name": "Long-Tail Mid Cap (Sample)",
+        "symbol": "TAIL",
+        "contract": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "priceUsd": 0.01874,
+        "sparkline": [
+          0.01642316,
+          0.01597774,
+          0.01575831,
+          0.01543596,
+          0.01596327,
+          0.01552126,
+          0.01592189,
+          0.01610773,
+          0.01649921,
+          0.01624212,
+          0.01631643,
+          0.01682898,
+          0.01724176,
+          0.01675967,
+          0.01714186,
+          0.01774714,
+          0.01798193,
+          0.01847903,
+          0.01803424,
+          0.01834649,
+          0.01844007,
+          0.01872689,
+          0.01897893,
+          0.0186817,
+          0.01818383,
+          0.01874444,
+          0.01864184,
+          0.01898641,
+          0.01952932,
+          0.01942836,
+          0.01884787,
+          0.01952488,
+          0.01980635,
+          0.01975547,
+          0.01999197,
+          0.02024089,
+          0.02002995,
+          0.01974787,
+          0.02010533,
+          0.01961739,
+          0.01936084,
+          0.01917758,
+          0.01889096,
+          0.01840272,
+          0.01893486,
+          0.01849397,
+          0.01806456,
+          0.01846946
+        ]
+      },
+      "snapshot": {
+        "liquidityUsd": 92000,
+        "volume24hUsd": 18400,
+        "marketCapUsd": 3400000,
+        "fdvUsd": 11900000,
+        "priceChange24hPct": -18.6,
+        "priceChange7dPct": 42.1,
+        "poolAgeDays": 23,
+        "txns24h": 2034,
+        "buys24h": 820,
+        "sells24h": 1214,
+        "topHolderPct": 19.8,
+        "mintAuthorityActive": false,
+        "freezeAuthorityActive": false,
+        "poolCount": 3
+      },
+      "pools": [
+        {
+          "dex": "Raydium",
+          "pair": "TAIL / SOL",
+          "liquidityUsd": 58000,
+          "volume24hUsd": 11200,
+          "ageDays": 23
+        },
+        {
+          "dex": "Orca",
+          "pair": "TAIL / USDC",
+          "liquidityUsd": 24000,
+          "volume24hUsd": 4900,
+          "ageDays": 19
+        },
+        {
+          "dex": "Meteora",
+          "pair": "TAIL / SOL",
+          "liquidityUsd": 10000,
+          "volume24hUsd": 2300,
+          "ageDays": 9
+        }
+      ],
+      "report": {
+        "score": 64,
+        "grade": "MODERATE RISK",
+        "verdict": "Tradeable, but respect the alerts below. Check slippage before entering and avoid market orders.",
+        "factors": [
+          {
+            "key": "liquidity",
+            "label": "Liquidity depth",
+            "score": 65,
+            "weight": 25,
+            "detail": "$92.0K across 3 pool(s)"
+          },
+          {
+            "key": "turnover",
+            "label": "Trading activity",
+            "score": 90,
+            "weight": 15,
+            "detail": "24h volume is 0.20x liquidity"
+          },
+          {
+            "key": "valuation",
+            "label": "Valuation & size",
+            "score": 54,
+            "weight": 15,
+            "detail": "mcap $3.40M · FDV $11.90M"
+          },
+          {
+            "key": "volatility",
+            "label": "Price stability",
+            "score": 55,
+            "weight": 15,
+            "detail": "24h -18.6% · 7d +42.1%"
+          },
+          {
+            "key": "age",
+            "label": "Pool age",
+            "score": 55,
+            "weight": 10,
+            "detail": "oldest pool ~23 day(s)"
+          },
+          {
+            "key": "flow",
+            "label": "Buy/sell balance",
+            "score": 68,
+            "weight": 10,
+            "detail": "820 buys / 1214 sells (24h)"
+          },
+          {
+            "key": "authority",
+            "label": "Authority & concentration",
+            "score": 58,
+            "weight": 10,
+            "detail": "mint authority renounced · freeze authority renounced · top holder 19.8%"
+          }
+        ],
+        "alerts": []
+      },
+      "links": [
+        {
+          "label": "Solscan",
+          "url": "https://solscan.io/token/9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM"
+        },
+        {
+          "label": "GeckoTerminal",
+          "url": "https://www.geckoterminal.com/solana/tokens/9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM"
+        },
+        {
+          "label": "DexScreener",
+          "url": "https://dexscreener.com/solana/9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM"
+        }
+      ],
+      "steps": [
+        {
+          "id": "identify",
+          "label": "Identify token",
+          "detail": "Loading sample snapshot"
+        },
+        {
+          "id": "market",
+          "label": "Fetch CoinGecko market data",
+          "detail": "Price, mcap, FDV, volume, 24h/7d change"
+        },
+        {
+          "id": "pools",
+          "label": "Fetch GeckoTerminal Solana pools",
+          "detail": "Liquidity, pool age, buy/sell flow"
+        },
+        {
+          "id": "score",
+          "label": "Run risk engine",
+          "detail": "7 weighted factors + hard safety flags"
+        },
+        {
+          "id": "report",
+          "label": "Compile due-diligence report",
+          "detail": "Score, alerts, verdict, explorer links"
+        }
+      ],
+      "dataSource": "Built-in sample snapshot (illustrative, not live market data)"
+    },
+    "sample-rugrisk": {
+      "mode": "sample",
+      "query": "sample-rugrisk",
+      "classified": {
+        "kind": "coingecko-id",
+        "value": "sample-rugrisk"
+      },
+      "token": {
+        "name": "Fresh Launch, High Risk (Sample)",
+        "symbol": "MOONX",
+        "contract": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "priceUsd": 0.000412,
+        "sparkline": [
+          0.00014347,
+          0.00015295,
+          0.00015759,
+          0.00016902,
+          0.00018428,
+          0.00017026,
+          0.00016899,
+          0.00018515,
+          0.00020787,
+          0.00021371,
+          0.00020384,
+          0.00021569,
+          0.00022668,
+          0.00022136,
+          0.00023063,
+          0.00021512,
+          0.00022273,
+          0.00021065,
+          0.00020752,
+          0.00020794,
+          0.00022485,
+          0.00024279,
+          0.00023506,
+          0.00025864,
+          0.00028149,
+          0.00028867,
+          0.00031588,
+          0.00034828,
+          0.00036417,
+          0.0003405,
+          0.00033846,
+          0.00037917,
+          0.00035417,
+          0.00038053,
+          0.00042659,
+          0.00041089,
+          0.00040901,
+          0.00037614,
+          0.00041904,
+          0.00044783,
+          0.00046921,
+          0.00048717,
+          0.00046081,
+          0.00043178,
+          0.00045231,
+          0.00042459,
+          0.00047515,
+          0.00048157
+        ]
+      },
+      "snapshot": {
+        "liquidityUsd": 6400,
+        "volume24hUsd": 41900,
+        "marketCapUsd": 118000,
+        "fdvUsd": 1450000,
+        "priceChange24hPct": 164.2,
+        "priceChange7dPct": 512,
+        "poolAgeDays": 2,
+        "txns24h": 3902,
+        "buys24h": 2610,
+        "sells24h": 1292,
+        "topHolderPct": 38.5,
+        "mintAuthorityActive": true,
+        "freezeAuthorityActive": true,
+        "poolCount": 1
+      },
+      "pools": [
+        {
+          "dex": "Raydium",
+          "pair": "MOONX / SOL",
+          "liquidityUsd": 6400,
+          "volume24hUsd": 41900,
+          "ageDays": 2
+        }
+      ],
+      "report": {
+        "score": 27,
+        "grade": "EXTREME RISK",
+        "verdict": "Multiple critical flags. The agent recommends avoiding this token until the critical alerts clear.",
+        "factors": [
+          {
+            "key": "liquidity",
+            "label": "Liquidity depth",
+            "score": 27,
+            "weight": 25,
+            "detail": "$6.4K across 1 pool(s)"
+          },
+          {
+            "key": "turnover",
+            "label": "Trading activity",
+            "score": 35,
+            "weight": 15,
+            "detail": "24h volume is 6.55x liquidity"
+          },
+          {
+            "key": "valuation",
+            "label": "Valuation & size",
+            "score": 13,
+            "weight": 15,
+            "detail": "mcap $118.0K · FDV $1.45M"
+          },
+          {
+            "key": "volatility",
+            "label": "Price stability",
+            "score": 16,
+            "weight": 15,
+            "detail": "24h +164.2% · 7d +512.0%"
+          },
+          {
+            "key": "age",
+            "label": "Pool age",
+            "score": 30,
+            "weight": 10,
+            "detail": "oldest pool ~2 day(s)"
+          },
+          {
+            "key": "flow",
+            "label": "Buy/sell balance",
+            "score": 74,
+            "weight": 10,
+            "detail": "2610 buys / 1292 sells (24h)"
+          },
+          {
+            "key": "authority",
+            "label": "Authority & concentration",
+            "score": 0,
+            "weight": 10,
+            "detail": "mint authority active · freeze authority active · top holder 38.5%"
+          }
+        ],
+        "alerts": [
+          {
+            "level": "critical",
+            "text": "Liquidity under $10k ($6.4K): a single sell can crater the price."
+          },
+          {
+            "level": "warning",
+            "text": "24h volume is 6.5x liquidity: possible wash trading or a hype spike."
+          },
+          {
+            "level": "warning",
+            "text": "FDV is 12.3x market cap: large locked supply overhang."
+          },
+          {
+            "level": "warning",
+            "text": "Price moved +164.2% in 24h: extreme volatility."
+          },
+          {
+            "level": "critical",
+            "text": "Oldest pool is only ~2 day(s) old: highest rug-pull window."
+          },
+          {
+            "level": "critical",
+            "text": "Mint authority is still active: supply can be inflated at any time."
+          },
+          {
+            "level": "critical",
+            "text": "Freeze authority is still active: holder accounts can be frozen."
+          },
+          {
+            "level": "critical",
+            "text": "Top holder controls 38.5% of supply."
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Solscan",
+          "url": "https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+        },
+        {
+          "label": "GeckoTerminal",
+          "url": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+        },
+        {
+          "label": "DexScreener",
+          "url": "https://dexscreener.com/solana/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+        }
+      ],
+      "steps": [
+        {
+          "id": "identify",
+          "label": "Identify token",
+          "detail": "Loading sample snapshot"
+        },
+        {
+          "id": "market",
+          "label": "Fetch CoinGecko market data",
+          "detail": "Price, mcap, FDV, volume, 24h/7d change"
+        },
+        {
+          "id": "pools",
+          "label": "Fetch GeckoTerminal Solana pools",
+          "detail": "Liquidity, pool age, buy/sell flow"
+        },
+        {
+          "id": "score",
+          "label": "Run risk engine",
+          "detail": "7 weighted factors + hard safety flags"
+        },
+        {
+          "id": "report",
+          "label": "Compile due-diligence report",
+          "detail": "Score, alerts, verdict, explorer links"
+        }
+      ],
+      "dataSource": "Built-in sample snapshot (illustrative, not live market data)"
+    }
+  }
+}

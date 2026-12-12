@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Long-Tail Risk Agent</title>
+<meta name="description" content="AI agent that scores Solana long-tail token risk from CoinGecko + GeckoTerminal data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">◉</div>
+  <div>
+    <h1>Solana Long-Tail Risk Agent</h1>
+    <p>Autonomous due diligence for long-tail Solana tokens · CoinGecko × GeckoTerminal data</p>
+  </div>
+  <span id="modeBadge" class="badge">SAMPLE MODE</span>
+</header>
+
+<main>
+  <section class="card controls">
+    <label for="query">Solana contract address or CoinGecko coin id</label>
+    <div class="row">
+      <input id="query" placeholder="e.g. bonk  ·  or a Solana mint address…" autocomplete="off" spellcheck="false">
+      <select id="mode" aria-label="Mode">
+        <option value="sample">Sample data</option>
+        <option value="live">Live (CoinGecko API)</option>
+      </select>
+      <button id="run">Run agent →</button>
+    </div>
+    <div class="presets" id="presets"></div>
+    <p class="hint" id="hint">Sample mode runs the full agent flow on built-in snapshots — no API key needed. Live mode calls the official CoinGecko API from the server; the key never reaches your browser.</p>
+    <ol class="steps" id="steps"></ol>
+    <p class="error" id="error" hidden></p>
+  </section>
+
+  <section id="result" hidden>
+    <div class="grid">
+      <div class="card score-card">
+        <div class="token-head">
+          <div>
+            <h2 id="tokenName">—</h2>
+            <p class="mono" id="tokenContract">—</p>
+          </div>
+          <div class="price"><span id="tokenPrice">—</span><small id="tokenChange"></small></div>
+        </div>
+        <canvas id="spark" width="640" height="140"></canvas>
+        <div class="gauge">
+          <div class="gauge-num"><span id="scoreNum">–</span><small>/100 safety</small></div>
+          <div class="gauge-bar"><div id="scoreBar"></div></div>
+          <div class="grade" id="grade">—</div>
+        </div>
+        <p id="verdict"></p>
+        <div class="links" id="links"></div>
+        <p class="source" id="source"></p>
+      </div>
+
+      <div class="card">
+        <h3>Risk factors</h3>
+        <div id="factors"></div>
+        <h3>Agent alerts</h3>
+        <ul class="alerts" id="alerts"></ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Solana liquidity pools (GeckoTerminal)</h3>
+      <table>
+        <thead><tr><th>DEX</th><th>Pair</th><th>Liquidity</th><th>24h volume</th><th>Pool age</th></tr></thead>
+        <tbody id="pools"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>Built for the Superteam Earn Long Tail Hackathon · AI Agents track · Not financial advice — the agent reports market-structure risk, not price predictions.</footer>
+<script src="app.js"></script>
+</body>
+</html>
